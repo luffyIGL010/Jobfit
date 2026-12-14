@@ -1198,7 +1198,7 @@ def main():
         cmd_score(args)
     elif args.cmd == "report":
         cmd_report(args)
-    
+
     else:
         cmd_parse(args)
         cmd_fetch(args)
